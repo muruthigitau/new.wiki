@@ -38,7 +38,31 @@ Define rates based on customer type, block rates, or service tiers.
 
 ### 📊 2. **Billing Operations**
 
-#### ⛽ 2.1 Meter Reading
+#### 📝 2.1 Service Requests
+
+Flow:
+
+1. Add Request → Survey → BOM → Sales Order
+2. Assign new Meter Numbers
+3. Auto-create Customer & Meter Linkage
+
+![Service Request Screenshot](./images/utility-service-request.png)
+
+```mermaid
+graph TD
+    A["Customer / Lead / Prospect (CRM)"] --> B["Create Service Request"]
+    B --> C["Create Customer"]
+    C --> D["Create Site Survey"]
+    D --> H["Create BOM"]
+    H --> G
+    H --> F
+    C --> F["Create Sales Order"]
+    C --> G["Create Sales Invoice"]
+```
+
+[![👉 Explore Service Request](https://img.shields.io/badge/👉_Explore_Utility_Service_Request-6f42c1?style=for-the-badge&logo=readthedocs&logoColor=fff)](./Service-Request)
+
+#### ⛽ 2.2 Meter Reading
 
 Steps:
 
@@ -51,33 +75,13 @@ Steps:
 
 ```mermaid
 graph TD
-    A[Meter Reading] --> B[Sales Order]
-    B --> C[Sales Invoice]
-    C --> D[Payment]
+    A[Service Request] --> B{Meter Reading}
+    B --> C[Sales Order]
+    C --> D[Sales Invoice]
+    D --> E[Payment]
 ```
 
 [![👉 Explore Meter Reading](https://img.shields.io/badge/👉_Explore_Meter_Reading-6f42c1?style=for-the-badge&logo=readthedocs&logoColor=fff)](./Meter-Reading)
-
-#### 📝 2.2 Service Requests
-
-Flow:
-
-1. Add Request → Survey → BOM → Sales Order
-2. Assign new Meter Numbers
-3. Auto-create Customer & Meter Linkage
-
-![Service Request Screenshot](./images/utility-service-request.png)
-
-```mermaid
-graph TD
-    A["Lead / Prospect / CRM Entry"] --> B["Create Service Request"]
-    B --> C["Site Survey"]
-    C --> D["Create BOM"]
-    D --> E["Sales Order"]
-    E --> F["Sales Invoice"]
-```
-
-[![👉 Explore Service Request](https://img.shields.io/badge/👉_Explore_Utility_Service_Request-6f42c1?style=for-the-badge&logo=readthedocs&logoColor=fff)](./Service-Request)
 
 #### 🧮 2.3 Mass Billing
 
