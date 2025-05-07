@@ -1,12 +1,10 @@
 <!-- Utility Billing & Property Management -->
 
-# 💡 Utility Billing & Property Management
+# 💡 Utility Billing & Property Management for ERPNext
 
 The **Utility Billing & Property Management App** is a powerful addition to [ERPNext](https://erpnext.com), designed to streamline **utility billing**, **property leasing**, and **tenant management**. Ideal for municipal utilities, real estate managers, and property developers.
 
 ![Overview](./images/workspace.png)
-
----
 
 ## 🔌 [Utility Billing](./Utility-Billing)
 
@@ -42,8 +40,6 @@ A comprehensive module for managing utility services (water, electricity, gas, e
 
 [![Explore More](https://img.shields.io/badge/%F0%9F%91%89%20Explore%20More-6f42c1?style=for-the-badge&logo=github)](./Utility-Billing)
 
----
-
 ## 🏢 [Property Management](./Property-Management)
 
 The Property Management module provides an end-to-end solution for rental operations — from onboarding tenants to recurring rent invoicing and utility billing.
@@ -76,8 +72,6 @@ Explore the doctypes that power the system. Below are categorized lists of **new
 - 📈 [Utility Tariff Block](./doctypes/Utility%20Tariff%20Block)
 - 🔢 [Meter Reading](./doctypes/Meter%20Reading)
 
----
-
 ## 🛠️ Installation (Self-Hosted)
 
 ```bash
@@ -96,32 +90,13 @@ bench get-app utility_billing https://github.com/navariltd/utility-billing.git
 bench --site [site_name] install-app utility_billing
 ```
 
----
-
 ## 📚 Documentation & Support
 
 Need help? Browse detailed guides, FAQs, or open an issue in our GitHub repo.
 
-  <a href="https://github.com/navariltd/utility-billing/wiki">
-    <img src="https://img.shields.io/badge/Full_Documentation-6366F1?style=for-the-badge&logo=readthedocs&logoColor=fff" alt="Docs">
-  </a>
-  
-  <a href="https://docs.erpnext.com">
-    <img src="https://img.shields.io/badge/ERPNext_Docs-FF6B6B?style=for-the-badge&logo=erpnext&logoColor=fff" alt="ERPNext Docs">
-  </a>
-  
-  <a href="https://frappeframework.com/docs">
-    <img src="https://img.shields.io/badge/Frappe_Framework-00C49A?style=for-the-badge&logo=frappe&logoColor=fff" alt="Frappe">
-  </a>
-  
-  <a href="https://discuss.frappe.io">
-    <img src="https://img.shields.io/badge/Community_Forum-F59E0B?style=for-the-badge&logo=discourse&logoColor=fff" alt="Forum">
-  </a>
-  
-  <a href="https://github.com/navariltd/utility-billing/issues">
-    <img src="https://img.shields.io/badge/Report_Issue-E63946?style=for-the-badge&logo=githubissues&logoColor=fff" alt="Issues">
-  </a>
-  
-  <a href="https://navari.co.ke">
-    <img src="https://img.shields.io/badge/Website-1E293B?style=for-the-badge&logo=googlechrome&logoColor=fff" alt="Website">
-  </a>
+[![Full Documentation](https://img.shields.io/badge/Full_Documentation-6366F1?style=for-the-badge&logo=readthedocs&logoColor=fff)](https://github.com/navariltd/utility-billing/wiki)
+[![ERPNext Docs](https://img.shields.io/badge/ERPNext_Docs-FF6B6B?style=for-the-badge&logo=erpnext&logoColor=fff)](https://docs.erpnext.com)
+[![Frappe Framework](https://img.shields.io/badge/Frappe_Framework-00C49A?style=for-the-badge&logo=frappe&logoColor=fff)](https://frappeframework.com/docs)
+[![Community Forum](https://img.shields.io/badge/Community_Forum-F59E0B?style=for-the-badge&logo=discourse&logoColor=fff)](https://discuss.frappe.io)
+[![Report Issue](https://img.shields.io/badge/Report_Issue-E63946?style=for-the-badge&logo=githubissues&logoColor=fff)](https://github.com/navariltd/utility-billing/issues)
+[![Website](https://img.shields.io/badge/Website-1E293B?style=for-the-badge&logo=googlechrome&logoColor=fff)](https://navari.co.ke)
