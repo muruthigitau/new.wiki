@@ -22,7 +22,7 @@ Configure preferences in the **Utility Settings** doctype.
 
 ![Utility Settings Screenshot](./images/utility-settings.png)
 
-[![👉 Explore Utility Billing Settings](https://img.shields.io/badge/👉_Explore_Utility_Billing_Settings-6f42c1?style=for-the-badge&logo=readthedocs&logoColor=fff)](./Utility-Billing-Settings)
+[![👉 Explore Utility Billing Settings](https://img.shields.io/badge/👉_Explore_Utility_Billing_Settings-6f42c1?style=for-the-badge&logo=readthedocs&logoColor=fff)](./Settings)
 
 #### 👥 1.2 Customer Grouping
 
@@ -106,6 +106,15 @@ Steps:
 Managed as **Serial Numbers**, assigned via **Warranty Claim**.
 
 ![Meter Screenshot](./images/meter-number.png)
+
+#### 📟 3.3 Sales Order and Sales Invoice Customizations
+
+The **Sales Order** and **Sales Invoice** Doctypes in ERPNext have been customized to incorporate new fields and sections related to utility billing, meter readings, and service requests
+
+> 🖼️ ![Sales Order Overview](./images/sales-order.png)
+> 🖼️ ![Sales Invoice Overview](./images/sales-invoice.png)
+
+[![👉 Explore Sales Order and Invoice](https://img.shields.io/badge/👉_Explore_Sales_Order_and_Invoice-6f42c1?style=for-the-badge&logo=readthedocs&logoColor=fff)](./Sales-Order-and-Invoice)
 
 ## 🚀 Quick Navigation
 

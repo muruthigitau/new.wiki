@@ -42,14 +42,24 @@ A comprehensive module for managing utility services (water, electricity, gas, e
 
 ## 🏢 [Property Management](./Property-Management)
 
-The Property Management module provides an end-to-end solution for rental operations — from onboarding tenants to recurring rent invoicing and utility billing.
+The **ERPNext Property Management** module simplifies rental operations from tenant onboarding to recurring rent and utility billing.
 
-- 🏠 Property structuring (Project → Building → Unit)
-- 📝 Service Requests from tenants
-- 📄 Contract generation
-- 💰 Deposit collection
-- 🔁 Rent invoicing via Auto Repeat
-- ⚡ Utility billing integration
+### 🌟 **Key Features:**
+
+- 🏘️ **Property Structure**: Organize by Project → Building → Floor → Unit
+- 📝 **Service Requests**: Capture tenant interest & unit selection
+- 📄 **Contracts**: Define rental terms, durations, and escalation rules
+- 💰 **Deposits & Booking**: Generate sales orders for upfront payments
+- 📃 **Invoicing**: Automate rent billing via **Auto Repeat**
+- ⚡ **Utility Billing**: Bill utility usage per unit and contract
+- 🔄 **Full Workflow Support**: From inquiry to billing with smooth transitions
+- 📈 **Escalation Rules**: Support periodic rent increases
+
+### ✅ **Benefits:**
+
+- Seamless management of units, leases, and tenants
+- Recurring and utility billing under a single customer record
+- Built-in support for renewals, notices, and changes
 
 ## [![Explore More](https://img.shields.io/badge/%F0%9F%91%89%20Explore%20More-6f42c1?style=for-the-badge&logo=github)](./Property-Management)
 
@@ -59,18 +69,18 @@ Explore the doctypes that power the system. Below are categorized lists of **new
 
 ### ✨ Customized Doctypes
 
-- 📑 [Contract](./doctypes/Contract)
-- 🧾 [Sales Invoice](./doctypes/Sales%20Invoice)
-- 📦 [Item](./doctypes/Item)
-- 💲 [Item Price](./doctypes/Item%20Price)
+- 📑 [Contract](./Contract)
+- 🧾 [Sales Order and Sales Invoice](./Sales-Order-and-Invoice)
+- 📦 [Item](./Utility-Billing#-3-important-notes)
+- 💲 [Item Price](./Utility-Billing#-13-price-lists--tariffs)
 
 ### 🆕 New Doctypes
 
-- 🏠 [Utility Property](./doctypes/Utility%20Property)
-- 📨 [Utility Service Request](./doctypes/Utility%20Service%20Request)
-- 📊 [Utility Bill Structure](./doctypes/Utility%20Bill%20Structure)
-- 📈 [Utility Tariff Block](./doctypes/Utility%20Tariff%20Block)
-- 🔢 [Meter Reading](./doctypes/Meter%20Reading)
+- 🏠 [Utility Billing Settings](./Settings)
+- 🏠 [Utility Property](./Property)
+- 📨 [Utility Service Request](./Service-Request)
+- 📊 [Utility Bill Structure](./Bill-Structure)
+- 🔢 [Meter Reading](./Meter-Reading)
 
 ## 🛠️ Installation (Self-Hosted)
 

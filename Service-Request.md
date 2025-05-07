@@ -54,15 +54,14 @@ The **Utility Bill Structure** provides a reusable billing configuration templat
 
 > Link the **Utility Bill Structure** to the Utility Service Request to auto-populate item rows and configure billing behavior.
 
-## [![👉 Explore Utility Bill Structure](https://img.shields.io/badge/👉_Explore_Utility_Bill_Structure-6f42c1?style=for-the-badge&logo=readthedocs&logoColor=fff)](./Utility-Bill-Structure)
+## [![👉 Explore Utility Bill Structure](https://img.shields.io/badge/👉_Explore_Utility_Bill_Structure-6f42c1?style=for-the-badge&logo=readthedocs&logoColor=fff)](./Bill-Structure)
 
 ### 🧾 Contract & Billing
 
 - **Contract Dates (start_date, end_date)**: Define service period.
-- **Auto Repeat Settings**: Frequency of recurring invoices (Monthly, Quarterly, Annually).
-- **Escalation Settings**: Enable automated rent or rate increases based on predefined rules.
-- **Utility Bill Structure**: Choose how the utility will be billed (e.g. flat rate, metered).
 - **Price List / Currency**: For dynamic pricing.
+
+## [![👉 Explore Contract](https://img.shields.io/badge/👉_Explore_Contract-6f42c1?style=for-the-badge&logo=readthedocs&logoColor=fff)](./Contract)
 
 ---
 
@@ -73,7 +72,7 @@ The **Utility Bill Structure** provides a reusable billing configuration templat
 
 ---
 
-### 🧰 Engineering/Network Info (Utility-Specific)
+### 🧰 Location/Network Info (Utility-Specific)
 
 - **Connection Size**: Define pipe or cable size.
 - **Pipe Distance / Type**: Record distance to water/sewer network.
