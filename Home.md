@@ -8,7 +8,7 @@ The **Utility Billing & Property Management App** is a powerful addition to [ERP
 
 ---
 
-## 🔌 [Utility Billing](./Utility-Billing.md)
+## 🔌 [Utility Billing](./Utility-Billing)
 
 A comprehensive module for managing utility services (water, electricity, gas, etc.) with end-to-end billing automation.
 
@@ -40,11 +40,11 @@ A comprehensive module for managing utility services (water, electricity, gas, e
 - **Inventory**: Meters as serials
 - **Accounting**: Auto-invoicing
 
-[![Explore More](https://img.shields.io/badge/%F0%9F%91%89%20Explore%20More-6f42c1?style=for-the-badge&logo=github)](./Utility-Billing.md)
+[![Explore More](https://img.shields.io/badge/%F0%9F%91%89%20Explore%20More-6f42c1?style=for-the-badge&logo=github)](./Utility-Billing)
 
 ---
 
-## 🏢 [Property Management](./Property-Management.md)
+## 🏢 [Property Management](./Property-Management)
 
 The Property Management module provides an end-to-end solution for rental operations — from onboarding tenants to recurring rent invoicing and utility billing.
 
@@ -55,7 +55,7 @@ The Property Management module provides an end-to-end solution for rental operat
 - 🔁 Rent invoicing via Auto Repeat
 - ⚡ Utility billing integration
 
-## [![Explore More](https://img.shields.io/badge/%F0%9F%91%89%20Explore%20More-6f42c1?style=for-the-badge&logo=github)](./Property-Management.md)
+## [![Explore More](https://img.shields.io/badge/%F0%9F%91%89%20Explore%20More-6f42c1?style=for-the-badge&logo=github)](./Property-Management)
 
 ## 🧾 Key Doctypes & Customizations
 
@@ -63,18 +63,18 @@ Explore the doctypes that power the system. Below are categorized lists of **new
 
 ### ✨ Customized Doctypes
 
-- 📑 [Contract](./doctypes/Contract.md)
-- 🧾 [Sales Invoice](./doctypes/Sales%20Invoice.md)
-- 📦 [Item](./doctypes/Item.md)
-- 💲 [Item Price](./doctypes/Item%20Price.md)
+- 📑 [Contract](./doctypes/Contract)
+- 🧾 [Sales Invoice](./doctypes/Sales%20Invoice)
+- 📦 [Item](./doctypes/Item)
+- 💲 [Item Price](./doctypes/Item%20Price)
 
 ### 🆕 New Doctypes
 
-- 🏠 [Utility Property](./doctypes/Utility%20Property.md)
-- 📨 [Utility Service Request](./doctypes/Utility%20Service%20Request.md)
-- 📊 [Utility Bill Structure](./doctypes/Utility%20Bill%20Structure.md)
-- 📈 [Utility Tariff Block](./doctypes/Utility%20Tariff%20Block.md)
-- 🔢 [Meter Reading](./doctypes/Meter%20Reading.md)
+- 🏠 [Utility Property](./doctypes/Utility%20Property)
+- 📨 [Utility Service Request](./doctypes/Utility%20Service%20Request)
+- 📊 [Utility Bill Structure](./doctypes/Utility%20Bill%20Structure)
+- 📈 [Utility Tariff Block](./doctypes/Utility%20Tariff%20Block)
+- 🔢 [Meter Reading](./doctypes/Meter%20Reading)
 
 ---
 
