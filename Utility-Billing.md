@@ -1,102 +1,107 @@
-# I. 🔌 **Utility Billing**
+# I. 🔌 **Utility Billing Overview**
 
-### 🧩 **Main Functionalities**
-
-### 🔌 **Utility Billing**
+### 🧩 Main Functionalities
 
 - 💬 Service Request Management
 - 📏 Meter Reading
 - 💰 Tariff Management
 - 🧾 Bulk Billing (Mass Billing)
 
-## 🔍 **Key Features**
+## 🔍 Key Modules & Features
 
-### 🧾 **1. Utility Billing**
+### 🧾 1. **Utility Billing Setup**
 
-🛠️ 1.1 [Utility Billing Setting](./Utility-Billing-Settings)
-Configure utility preferences in the **Utility Settings** doctype.
+#### 🛠️ 1.1 Utility Billing Settings
+
+Configure preferences in the **Utility Settings** doctype.
 
 **Key Fields:**
 
-- 🔄 **Sales Order / Invoice / Stock Entry Creation State** — Choose "Draft" or "Submitted"
+- 🔄 **Sales Order / Invoice / Stock Entry Creation State** — Choose between "Draft" or "Submitted"
 - 📦 **Merge Sales Orders** — One invoice per customer across multiple orders
 
-[![Utility Billing Settings](https://img.shields.io/badge/👉_Explore_Utility_Billing_Settings-6f42c1?style=for-the-badge&logo=readthedocs&logoColor=fff)](./Utility-Billing-Settings)
+![Utility Settings Screenshot](./images/utility-settings.png)
+
+[![👉 Explore Utility Billing Settings](https://img.shields.io/badge/👉_Explore_Utility_Billing_Settings-6f42c1?style=for-the-badge&logo=readthedocs&logoColor=fff)](./Utility-Billing-Settings)
 
 #### 👥 1.2 Customer Grouping
 
-- Segment customers (e.g., Residential, Commercial) for tailored billing
-  🔗 [Customer Groups](https://docs.erpnext.com/docs/user/manual/en/customer-group)
+Segment customers for tailored billing (e.g., Residential, Commercial).
+
+[![Customer Groups](https://img.shields.io/badge/Customer_Groups-FFB703?style=for-the-badge&logo=users&logoColor=000)](https://docs.erpnext.com/docs/user/manual/en/customer-group)
 
 #### 💲 1.3 Price Lists & Tariffs
 
-- Define prices based on customer type, block rates, or service tiers
-  🔗 [Price Lists](https://docs.erpnext.com/docs/user/manual/en/price-lists)
+Define rates based on customer type, block rates, or service tiers.
 
-### 📊 **2. Billing Management**
+[![Price Lists](https://img.shields.io/badge/Price_Lists-457B9D?style=for-the-badge&logo=pricetag&logoColor=fff)](https://docs.erpnext.com/docs/user/manual/en/price-lists)
+
+### 📊 2. **Billing Operations**
 
 #### ⛽ 2.1 Meter Reading
 
-**Steps:**
+Steps:
 
 1. Select Customer
 2. Add Utility Item & Enter Current Reading
-3. System fetches previous reading & calculates usage
-4. Auto creates Sales Order on Submit
+3. System auto-calculates usage
+4. Sales Order is generated on Submit
+
+![Meter Reading Screenshot](./images/meter-reading.png)
+
+```mermaid
+graph TD
+    A[Meter Reading] --> B[Sales Order]
+    B --> C[Sales Invoice]
+    C --> D[Payment]
+```
+
+[![👉 Explore Meter Reading](https://img.shields.io/badge/👉_Explore_Meter_Reading-6f42c1?style=for-the-badge&logo=readthedocs&logoColor=fff)](./Meter-Reading)
 
 #### 📝 2.2 Service Requests
 
-**Flow:**
+Flow:
 
 1. Add Request → Survey → BOM → Sales Order
-2. New Meter Numbers may be assigned during request
-3. Auto-create Customer profile & meter linkage
+2. Assign new Meter Numbers
+3. Auto-create Customer & Meter Linkage
+
+![Service Request Screenshot](./images/utility-service-request.png)
+
+```mermaid
+graph TD
+    A["Lead / Prospect / CRM Entry"] --> B["Create Service Request"]
+    B --> C["Site Survey"]
+    C --> D["Create BOM"]
+    D --> E["Sales Order"]
+    E --> F["Sales Invoice"]
+```
+
+[![👉 Explore Service Request](https://img.shields.io/badge/👉_Explore_Utility_Service_Request-6f42c1?style=for-the-badge&logo=readthedocs&logoColor=fff)](./Service-Request)
 
 #### 🧮 2.3 Mass Billing
 
-**Steps:**
+Steps:
 
-1. Select Sales Orders
-2. Menu → Create Sales Invoice
+1. Select multiple Sales Orders
+2. Use Menu → "Create Sales Invoice"
 3. Background job auto-generates invoices
 
-### 📌 **3. Important Notes**
+![Mass Billing Screenshot](./images/mass-billing.png)
+
+### 📌 3. Important Notes
 
 #### 🔧 3.1 Item Configuration
 
-- ✅ Tick "Is Utility Item" to mark billable services
+✅ Tick "Is Utility Item" to mark billable services.
+
+![Is Utility Item Screenshot](./images/is_utility_item.png)
 
 #### 📟 3.2 Meter Numbers
 
-- Managed as **Serial Numbers**, assigned via **Warranty Claim**
+Managed as **Serial Numbers**, assigned via **Warranty Claim**.
 
-## 📊 **Visual Process Flows**
-
-### 🔌 **Utility Service Request Process**
-
-```mermaid
-graph TD
-    A["Customer / Lead / Prospect (CRM)"] --> B["Create Service Request"]
-    B --> C["Create Customer"]
-    C --> D["Create Site Survey"]
-    D --> H["Create BOM"]
-    H --> G
-    H --> F
-    C --> F["Create Sales Order"]
-    C --> G["Create Sales Invoice"]
-```
-
-💡 Customer can be automatically created on submit, depending on configuration in settings (**Utility Billing Settings**).
-
-### 🔌 **Utility Billing Workflow**
-
-```mermaid
-graph TD
-    A[Service Request] --> B{Meter Reading}
-    B --> C[Sales Order]
-    C --> D[Sales Invoice]
-    D --> E[Payment]
-```
+![Meter Screenshot](./images/meter-number.png)
 
 ## 🚀 Quick Navigation
 
